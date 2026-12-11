@@ -159,6 +159,7 @@ Collection of LeetCode questions
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/1512-number-of-good-pairs) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/1523-count-odd-numbers-in-an-interval-range) |
+| [2413-smallest-even-multiple](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/2469-convert-the-temperature) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2769-find-the-maximum-achievable-number](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/2769-find-the-maximum-achievable-number) |
@@ -339,4 +340,8 @@ Collection of LeetCode questions
 |  |
 | ------- |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/0961-n-repeated-element-in-size-2n-array) |
+## Number Theory
+|  |
+| ------- |
+| [2413-smallest-even-multiple](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/2413-smallest-even-multiple) |
 <!---LeetCode Topics End-->
