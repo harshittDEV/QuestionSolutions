@@ -161,6 +161,7 @@ Collection of LeetCode questions
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1688-count-of-matches-in-tournament](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/1688-count-of-matches-in-tournament) |
 | [2235-add-two-integers](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/2235-add-two-integers) |
+| [2396-strictly-palindromic-number](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/2396-strictly-palindromic-number) |
 | [2413-smallest-even-multiple](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/2469-convert-the-temperature) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/2520-count-the-digits-that-divide-a-number) |
@@ -274,6 +275,7 @@ Collection of LeetCode questions
 | [0881-boats-to-save-people](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/0977-squares-of-a-sorted-array) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2396-strictly-palindromic-number](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/2396-strictly-palindromic-number) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3884-first-matching-character-from-both-ends](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Binary Search
@@ -351,4 +353,8 @@ Collection of LeetCode questions
 |  |
 | ------- |
 | [2413-smallest-even-multiple](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/2413-smallest-even-multiple) |
+## Brainteaser
+|  |
+| ------- |
+| [2396-strictly-palindromic-number](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/2396-strictly-palindromic-number) |
 <!---LeetCode Topics End-->
