@@ -107,6 +107,7 @@ Collection of LeetCode questions
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [1773-count-items-matching-a-rule](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/1773-count-items-matching-a-rule) |
 | [1920-build-array-from-permutation](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/1920-build-array-from-permutation) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/2078-two-furthest-houses-with-different-colors) |
@@ -167,6 +168,7 @@ Collection of LeetCode questions
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [1688-count-of-matches-in-tournament](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/1688-count-of-matches-in-tournament) |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2235-add-two-integers](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/2235-add-two-integers) |
 | [2396-strictly-palindromic-number](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/2396-strictly-palindromic-number) |
 | [2413-smallest-even-multiple](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/2413-smallest-even-multiple) |
@@ -366,6 +368,7 @@ Collection of LeetCode questions
 ## Number Theory
 |  |
 | ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2413-smallest-even-multiple](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/2413-smallest-even-multiple) |
 ## Brainteaser
 |  |
@@ -375,4 +378,12 @@ Collection of LeetCode questions
 |  |
 | ------- |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/1561-maximum-number-of-coins-you-can-get) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1979-find-greatest-common-divisor-of-array](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 <!---LeetCode Topics End-->
