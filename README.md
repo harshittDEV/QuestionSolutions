@@ -155,6 +155,7 @@ Collection of LeetCode questions
 | ------- |
 | [0605-can-place-flowers](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/0605-can-place-flowers) |
 | [0881-boats-to-save-people](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/0881-boats-to-save-people) |
+| [1323-maximum-69-number](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/1323-maximum-69-number) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -165,6 +166,7 @@ Collection of LeetCode questions
 | [0066-plus-one](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/0066-plus-one) |
 | [0412-fizz-buzz](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/0412-fizz-buzz) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1323-maximum-69-number](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/1323-maximum-69-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1512-number-of-good-pairs](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/1512-number-of-good-pairs) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/1523-count-odd-numbers-in-an-interval-range) |
