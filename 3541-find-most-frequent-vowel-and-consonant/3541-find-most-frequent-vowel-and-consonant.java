@@ -1,26 +1,24 @@
 class Solution {
     public int maxFreqSum(String s) {
-        Map<Character,Integer> vfreq =new HashMap<>();
-         Map<Character,Integer> cfreq =new HashMap<>();
-        for(char c:s.toCharArray()){
-            if(c=='a' || c=='e'||c=='i'||c=='o'||c=='u'){
-                vfreq.put(c,vfreq.getOrDefault(c,0)+1);
-            }
-            else{
-                cfreq.put(c,cfreq.getOrDefault(c,0)+1);
-            }
+        int maxv=0;
+        int maxc=0;
+        int[] freq=new int[26];
+        for (char c : s.toCharArray()) {
+            freq[c - 'a']++;
         }
-         int maxV = 0;
-        int maxC = 0;
-        for (int freq : vfreq.values()) {
-            maxV = Math.max(maxV, freq);
-        }
+        for (int i = 0; i < 26; i++) {
 
-        for (int freq : cfreq.values()) {
-            maxC = Math.max(maxC, freq);
-        }
+    char c = (char) (i + 'a');
 
-        return maxV + maxC;
+    if (c == 'a' || c == 'e' || c == 'i' ||
+        c == 'o' || c == 'u') {
 
+        maxv = Math.max(maxv, freq[i]);
+
+    } else {
+        maxc = Math.max(maxc, freq[i]);
+    }
+}
+return maxv+maxc;
     }
 }
