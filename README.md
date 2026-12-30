@@ -224,6 +224,7 @@ Collection of LeetCode questions
 | [2418-sort-the-people](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/2418-sort-the-people) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3110-score-of-a-string](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/3110-score-of-a-string) |
+| [3146-permutation-difference-between-two-strings](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/3146-permutation-difference-between-two-strings) |
 | [3280-convert-date-to-binary](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/3280-convert-date-to-binary) |
 | [3498-reverse-degree-of-a-string](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
@@ -266,6 +267,7 @@ Collection of LeetCode questions
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2351-first-letter-to-appear-twice](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/2351-first-letter-to-appear-twice) |
 | [2418-sort-the-people](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/2418-sort-the-people) |
+| [3146-permutation-difference-between-two-strings](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/3146-permutation-difference-between-two-strings) |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/3162-find-the-number-of-good-pairs-i) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/3541-find-most-frequent-vowel-and-consonant) |
