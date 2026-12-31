@@ -1,6 +1,7 @@
 class Solution {
     public int findTheDistanceValue(int[] arr1, int[] arr2, int d) {
         Arrays.sort(arr2);
+         Arrays.sort(arr1);
         int count=0;
         for(int i=0;i<arr1.length;i++){
             int low=0;
