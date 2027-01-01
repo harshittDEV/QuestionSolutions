@@ -79,6 +79,7 @@ Collection of LeetCode questions
 | [0066-plus-one](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0169-majority-element](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/0349-intersection-of-two-arrays) |
@@ -255,6 +256,7 @@ Collection of LeetCode questions
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/0349-intersection-of-two-arrays) |
@@ -285,6 +287,7 @@ Collection of LeetCode questions
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/0387-first-unique-character-in-a-string) |
 | [1512-number-of-good-pairs](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/1512-number-of-good-pairs) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/1684-count-the-number-of-consistent-strings) |
@@ -330,6 +333,7 @@ Collection of LeetCode questions
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/0349-intersection-of-two-arrays) |
@@ -423,4 +427,12 @@ Collection of LeetCode questions
 |  |
 | ------- |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/harshitsinghh1128/QuestionSolutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
